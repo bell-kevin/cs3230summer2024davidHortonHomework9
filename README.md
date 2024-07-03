@@ -1,7 +1,10 @@
 <a name="readme-top"></a>
 
 # 
-curl -X POST -H "Content-Type: application/json" -d @request.json http://localhost:8080/alexa | jq
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework9/blob/main/screenshots/Screenshot%20from%202024-07-02%2022-46-15.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework9/blob/main/screenshots/Screenshot%20from%202024-07-02%2022-47-48.png)
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
